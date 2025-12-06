@@ -2,7 +2,7 @@
 
 A benchmark comparing three popular agent frameworks: **Dify**, **LangChain**, and **LangGraph**.
 
-## 📊 Overview
+##  Overview
 
 This project evaluates agent frameworks across different task types:
 
@@ -12,14 +12,14 @@ This project evaluates agent frameworks across different task types:
 | **Multi-turn Q&A** | Handling context in conversations |
 | **API Call** | Correctly using tools to fetch information |
 
-## 🎯 Metrics
+##  Metrics
 
 - **Accuracy** - Correctness of responses (LLM-judged)
 - **Tool Call Success Rate** - Reliability of tool usage
 - **Reasoning Quality** - Clarity and logic of thought process
 - **Latency** - Time taken to complete tasks
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 agent_benchmark/
@@ -39,7 +39,7 @@ agent_benchmark/
 └── requirements.txt        # Dependencies
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Install Dependencies
 
@@ -71,7 +71,7 @@ python main.py
 - **Raw results:** `benchmark_results.json`
 - **Report:** `benchmark_report.md`
 
-## 📝 Adding Test Cases
+##  Adding Test Cases
 
 Edit `data/dataset.json` to add new test cases:
 
@@ -84,6 +84,7 @@ Edit `data/dataset.json` to add new test cases:
 }
 ```
 
-## 📄 License
+## License
 
 MIT License
+
