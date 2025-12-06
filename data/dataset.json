@@ -1,0 +1,32 @@
+[
+  {
+    "id": "paper_summary_1",
+    "type": "paper_summary",
+    "input": "Summarize the following text about Attention mechanisms: 'The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.'",
+    "expected_output": "The text introduces the Transformer, a new network architecture that relies solely on attention mechanisms, eliminating the need for recurrent or convolutional networks found in traditional sequence transduction models."
+  },
+  {
+    "id": "qa_1",
+    "type": "multi_turn_qa",
+    "input": "What is the capital of France?",
+    "history": [],
+    "expected_output": "Paris"
+  },
+  {
+    "id": "qa_2",
+    "type": "multi_turn_qa",
+    "input": "What is its population?",
+    "history": [
+      {"role": "user", "content": "What is the capital of France?"},
+      {"role": "assistant", "content": "Paris"}
+    ],
+    "expected_output": "Approximately 2.1 million (inner city) or 12 million (metro area)."
+  },
+  {
+    "id": "api_1",
+    "type": "api_call",
+    "input": "What is the weather in Tokyo?",
+    "expected_tool": "get_weather",
+    "expected_args": {"location": "Tokyo"}
+  }
+]
